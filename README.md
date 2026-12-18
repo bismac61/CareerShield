@@ -55,6 +55,39 @@ CareerShield is a job portal that helps users find jobs and spot warning signs o
 - Scanned or image-based CVs cannot be read.
 - The app is made for local use. It needs more security work before going online.
 
+## Project Structure
+
+```text
+CareerShield/
+│
+├── app.py
+├── cv.py
+├── db.py
+├── detector.py
+├── import_jobs.py
+├── portal.py
+├── search.py
+│
+├── public/
+├── static/
+├── templates/
+│
+├── schema.sql
+├── update2.sql
+├── update3.sql
+├── requirements.txt
+├── run.bat
+├── .env.example
+├── .gitignore
+└── README.md
+```
+
+## Installation Requirements
+
+- Python installed on your computer.
+- A Supabase account and project.
+- Internet connection for Supabase and external job APIs.
+- Required Python packages listed in `requirements.txt`.
 ## Developed By
 
 **Name:** Bisma Asif
