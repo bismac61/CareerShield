@@ -57,4 +57,8 @@ CareerShield is a job portal that helps users find jobs and spot warning signs o
 
 ## Developed By
 
-**Eiman Shakoor**
+**Name:** Bisma Asif
+
+**Project:** CareerShield
+
+**Signature:** Bisma Asif
